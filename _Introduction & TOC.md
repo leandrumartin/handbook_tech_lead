@@ -52,140 +52,81 @@ we\'re here to help you succeed.
 
 ## **Table of Contents**
 
-> Introduction
-
-1.  Understanding Your Role
-
-    - Core Responsibilities
-
-    - Stakeholder Map
-
-    - Keys to Success
-
-    - Communication
-
-    - Time Management
-
-2.  Team Leadership
-
-    - Building Team Culture
-
-    - Running Effective Meetings
-
-    - Communication Guidelines
-
-    - Mentoring Junior Developers
-
-    - Conflict Resolution
-
-    - Remote Team Management
-
-3.  Open Source Management
-
-    - OSS Best Practices
-
-    - Community Guidelines
-
-    - License Compliance
-
-    - Managing Contributions
-
-    - Issue Triage
-
-    - Release Management
-
-4.  Technical Leadership
-
-    - Code Quality & Standards
-
-    - Architecture & Design
-
-    - Security Best Practices
-
-    - Code Review Process
-
-    - Documentation Requirements
-
-    - Technical Debt Management
-
-5.  Product Management
-
-    - Working with Clients
-
-    - Requirements Gathering
-
-    - Feature Prioritization
-
-    - Product Roadmapping
-
-    - User Testing & Feedback
-
-    - Release Planning
-
-6.  Project Management
-
-    - Agile Development Process
-
-      i.  Work Cycle And Pull Requests
-
-    - Task Management
-
-      i.  GitHub Issues
-
-    - Sprint Planning & Execution
-
-      i.  GitHub Project
-
-    - Progress Tracking
-
-    - Risk Management
-
-    - Timeline Planning
-
-7.  Program Requirements
-
-    - Deliverables & Deadlines
-
-    - Assessment Criteria
-
-    - Required Documentation
-
-    - Client Interactions
-
-    - Program Staff Support
-
-8.  Professional Development
-
-    - Leadership Growth
-
-    - Career Development
-
-    - Networking Opportunities
-
-    - Portfolio Building
-
-    - Industry Preparation
-
-9.  Resources & Tools
-
-    - Development Tools
-
-    - Communication Platforms
-
-    - Project Management Software
-
-    - Documentation Templates
-
-    - Useful Links & References
-
-Appendices
-
-A.  Glossary
-
-B.  Checklists
-
-C.  Templates
-
-D.  FAQs
-
-E.  Contact Information
+1. [Understanding Your Role](1.%20Understanding%20Your%20Role.md)
+   - Core Responsibilities
+   - Stakeholder Map
+   - Keys to Success
+   - Communication
+   - Time Management
+
+2. [Team Leadership](2.%20Team%20Leadership.md)
+   - Building Team Culture
+   - Running Effective Meetings
+   - Communication Guidelines
+   - Mentoring Junior Developers
+   - Conflict Resolution
+   - Remote Team Management
+
+3. [Open Source Management](3.%20Community%20Management.md)
+   - OSS Best Practices
+   - Community Guidelines
+   - License Compliance
+   - Managing Contributions
+   - Issue Triage
+   - Release Management
+
+4. [Technical Leadership](4.%20Technical%20Leadership.md)
+   - Code Quality & Standards
+   - Architecture & Design
+   - Security Best Practices
+   - Code Review Process
+   - Documentation Requirements
+   - Technical Debt Management
+
+5. [Product Management](5.%20Product%20Management.md)
+   - Working with Clients
+   - Requirements Gathering
+   - Feature Prioritization
+   - Product Roadmapping
+   - User Testing & Feedback
+   - Release Planning
+
+6. [Project Management](6.%20Project%20Management.md)
+   - Agile Development Process
+     - Work Cycle And Pull Requests
+   - Task Management
+     - GitHub Issues
+   - Sprint Planning & Execution
+     - GitHub Project
+   - Progress Tracking
+   - Risk Management
+   - Timeline Planning
+
+7. [Program Requirements](7.%20Program%20Requirements.md)
+   - Deliverables & Deadlines
+   - Assessment Criteria
+   - Required Documentation
+   - Client Interactions
+   - Program Staff Support
+
+8. [Professional Development](8.%20Professional%20Development.md)
+   - Leadership Growth
+   - Career Development
+   - Networking Opportunities
+   - Portfolio Building
+   - Industry Preparation
+
+9. [Resources & Tools](9.%20Resources%20and%20Tools.md)
+   - Development Tools
+   - Communication Platforms
+   - Project Management Software
+   - Documentation Templates
+   - Useful Links & References
+
+**Appendices**
+
+- [A. Glossary](A.%20Glossary.md)
+- [B. Checklists](B.%20Checklists.md)
+- [C. Templates](C.%20Templates.md)
+- [D. FAQs](D.%20FAQs.md)
+- [E. Contact Information](E.%20Contact%20Information.md)
